@@ -1,4 +1,4 @@
-// Training Tracker V2.4.2 – China 10-week block
+// Training Tracker V2.4.3 – China 10-week block
 // Legacy names are retained so historical sessions keep readable labels in Progress/CSV.
 const LEGACY_EXERCISES=[
  {id:"incline_press",name:"Incline Dumbbell / Smith Press"},
@@ -38,7 +38,7 @@ const PLAN={
  lower:{title:"Einheit 3 – Lower + Core",subtitle:"China Block • Beine, Hüfte & Rumpf",type:"strength",warmup:"Wall Angels ×10 + Inchworm Walkouts ×2 + World's Greatest Stretch ×10 + Leg Swings vor/zurück ×10 je Bein + Leg Swings seitlich ×10 je Bein + Bodyweight Split Squat ×6/Seite + Glute Bridge ×10 + Squat ×8.",exercises:[
   {id:"bulgarian",name:"Bulgarian Split Squat",sets:3,min:8,max:10,unit:"Wdh./Seite",mode:"load",rest:120,note:"2 RIR • schwächere Seite zuerst"},
   {id:"china_smith_squat",name:"Smith Squat",sets:3,min:8,max:12,unit:"Wdh.",mode:"load",rest:120,note:"2 RIR • China-Smith"},
-  {id:"china_smith_hip_thrust",name:"Smith Hip Thrust",sets:3,min:8,max:12,unit:"Wdh.",mode:"load",rest:90,note:"1–2 RIR • Bank/Setup konstant halten"},
+  {id:"china_smith_hip_thrust",name:"Single-Leg Hip Thrust on Bench",sets:3,min:8,max:12,unit:"Wdh./Seite",mode:"load",rest:90,note:"1–2 RIR • Bodyweight / optionale Zusatzlast • schwächere Seite zuerst"},
   {id:"china_medball_curl",name:"Medicine Ball Hamstring Curl",sets:2,min:10,max:15,unit:"Wdh.",mode:"load",rest:75,note:"1–2 RIR • Hüfte stabil/angehoben"},
   {id:"china_leg_extension",name:"Leg Extension",sets:2,min:10,max:15,unit:"Wdh.",mode:"load",rest:75,note:"1–2 RIR • Sitz/ROM konstant halten"},
   {id:"china_calf_raise",name:"Calf Raise",sets:3,min:10,max:15,unit:"Wdh.",mode:"load",rest:60,note:"1 RIR"},
