@@ -1,4 +1,4 @@
-// Training Tracker V2.4.3 – China 10-week block
+// Training Tracker V2.4.4 – China 10-week block
 // Legacy names are retained so historical sessions keep readable labels in Progress/CSV.
 const LEGACY_EXERCISES=[
  {id:"incline_press",name:"Incline Dumbbell / Smith Press"},
@@ -21,7 +21,8 @@ const LEGACY_EXERCISES=[
  {id:"hyperextension",name:"45° Hyperextension"},
  {id:"farmer",name:"Farmer Carry"},
  {id:"face_pull",name:"Face Pull"},
- {id:"china_lat_pull",name:"Lat Pulldown – China-Maschine"}
+ {id:"china_lat_pull",name:"Lat Pulldown – China-Maschine"},
+ {id:"china_db_rdl",name:"Dumbbell Romanian Deadlift"}
 ];
 
 const PLAN={
@@ -49,7 +50,7 @@ const PLAN={
   {id:"pushup",name:"Push-up / Weighted Push-up",sets:3,min:8,max:15,unit:"Wdh.",mode:"load",rest:90,note:"1–2 RIR"},
   {id:"china_one_arm_lat_pull_full",name:"One-Arm Cable Lat Pulldown",sets:3,min:8,max:12,unit:"Wdh./Seite",mode:"load",rest:90,note:"1–2 RIR • hoher Kabelzug schräg zur Hüfte • schwächere Seite zuerst"},
   {id:"reverse_lunge",name:"Reverse Lunge",sets:2,min:8,max:10,unit:"Wdh./Seite",mode:"load",rest:90,note:"2 RIR • schwächere Seite zuerst"},
-  {id:"china_db_rdl",name:"Dumbbell Romanian Deadlift",sets:2,min:8,max:12,unit:"Wdh.",mode:"load",rest:90,note:"2–3 RIR • Hanteln dicht am Körper • kontrollierte ROM"},
+  {id:"china_cable_pull_through",name:"Cable Pull-Through",sets:2,min:10,max:15,unit:"Wdh.",mode:"load",rest:90,note:"2–3 RIR • Seil am tiefen Kabelzug • kontrollierte Hüftstreckung • nur beschwerdefrei",firstSessionDetail:"Nur beschwerdefrei starten. Sehr leichtes Gewicht und 3–4 RIR für den Einstieg; bei erneutem Ziehen abbrechen. Regulär 2–3 RIR, sobald die Übung auch am Folgetag gut vertragen wird."},
   {id:"farmer",name:"Farmer Carry",sets:3,min:30,max:45,unit:"Sek.",mode:"time",rest:75,note:"stabile Haltung • Reserve in Sek."},
   {id:"china_face_pull",name:"Face Pull",sets:2,min:15,max:20,unit:"Wdh.",mode:"load",rest:60,note:"1–2 RIR"}
  ]},
