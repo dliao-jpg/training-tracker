@@ -1,5 +1,5 @@
-const CACHE="training-tracker-v2.9.3";
-const ASSETS=["./","./index.html","./app.css?v=2.4.3","./plan.js?v=2.4.3","./app.js?v=2.4.3","./recommendation.js?v=2.4.3","./storage.js?v=2.4.3","./manifest.webmanifest","./icon.svg"];
+const CACHE="training-tracker-v2.9.4";
+const ASSETS=["./","./index.html","./app.css?v=2.4.4","./plan.js?v=2.4.4","./app.js?v=2.4.4","./recommendation.js?v=2.4.4","./storage.js?v=2.4.4","./manifest.webmanifest","./icon.svg"];
 
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));
