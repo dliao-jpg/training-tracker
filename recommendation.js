@@ -1,4 +1,4 @@
-// Training Tracker V2.4.3 – RIR-first recommendation layer + timed carry reserve
+// Training Tracker V2.4.4 – RIR-first recommendation layer + timed carry reserve
 (function(){
   const css=`
   .todayReco{margin-top:10px;border-radius:12px;padding:11px 12px;background:#18202b;border:1px solid #314158}
@@ -81,8 +81,9 @@
     return w?`Heute: ${w} kg beibehalten`:'Heute: gleiche Variante beibehalten';
   }
   function recommendation(k,p){
-    const h=history(k,p.id), last=h[0];
+    const h=history(k,p.id).filter(x=>!p.firstSessionDetail||sets(x).length), last=h[0];
     if(!last){
+      if(p.firstSessionDetail)return {tone:'neutral',head:'Heute: bewusst leicht einsteigen',detail:p.firstSessionDetail};
       if(p.mode==='time')return {tone:'neutral',head:'Heute: Einstiegsgewicht wählen',detail:`Wähle ein Gewicht für etwa ${p.min}–35 Sekunden pro Satz bei stabiler Haltung und ungefähr 10–15 Sekunden Reserve.`};
       return {tone:'neutral',head:'Heute: Einstiegsgewicht wählen',detail:`Wähle eine Last, mit der du ungefähr die Mitte von ${p.min}–${p.max} ${p.unit} sauber mit ${rirLabel(p)} schaffst. Technik und volle ROM bleiben konstant.`};
     }
@@ -129,7 +130,7 @@
     p.exercises.forEach(ex=>{
       const card=workoutBody.querySelector(`.exercise[data-id="${ex.id}"]`);
       if(!card)return;
-      const last=history(k,ex.id)[0];
+      const last=history(k,ex.id).find(x=>!ex.firstSessionDetail||sets(x).length);
 
       if(ex.mode==='time'){
         const rows=[...card.querySelectorAll('.setrow')];
